@@ -18,4 +18,5 @@ int main(){
     scanf("%ld",&n);
     if(prime(n)){printf("prime");}
     else{printf("not prime");}
+return 0;
 }
